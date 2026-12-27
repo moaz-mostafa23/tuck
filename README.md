@@ -77,3 +77,7 @@ swift test             # logic and keyboard tests
 | `scripts` | Install, icon drawing and the self test |
 
 The self test drives real apps, so keep your hands off the keyboard while it runs. It uses scratch files, not your saved items.
+
+## License
+
+[MIT](LICENSE)
